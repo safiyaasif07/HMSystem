@@ -89,3 +89,8 @@ ID Customer Room Check-In Check-Out Payment Request Status
 License
 
 This project is licensed under the MIT License – see the LICENSE file for details.
+
+Output of the program:
+
+<img width="1892" height="957" alt="image" src="https://github.com/user-attachments/assets/da95d70a-0f57-4a60-bba0-6e70245bd72e" />
+
